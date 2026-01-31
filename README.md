@@ -6,6 +6,13 @@ This project is a feature-rich barcode scanner with animation capture capabiliti
 
 ![Demo Gif](./demo_01.gif)
 
+<br>
+
+If you're interest, Please download app from this link : [`Download apk`](https://tsfr.io/join/24bzc9)
+
+
+<!-- https://tsfr.io/join/24bzc9 -->
+
 ## ✨ Features
 
 - Real-Time Barcode Detection: Detects various barcode formats instantly from live camera feed.
