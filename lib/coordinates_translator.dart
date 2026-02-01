@@ -58,6 +58,7 @@ import 'dart:ui';
 import 'package:camera/camera.dart';
 import 'package:google_mlkit_commons/google_mlkit_commons.dart';
 
+
 double translateX(
   double x,
   Size canvasSize,

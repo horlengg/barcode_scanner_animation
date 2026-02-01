@@ -1,10 +1,16 @@
 # Barcode Scanner
+
 This project is a feature-rich barcode scanner with animation capture capabilities. It can detect barcodes from images and live camera feed, automatically zooming in to enhance detection accuracy. The scanner supports multiple barcode formats and offers a variety of functionalities such as real-time preview, flash control, image upload for barcode scanning, tap-to-focus, vibration feedback on detection, and optimized widget performance for a smooth user experience. Compatible with both Android and iOS devices, it leverages Google ML Kit for reliable barcode recognition.
+
 ---
 <br>
 <br>
 
 ![Demo Gif](./demo_01.gif)
+
+<br>
+
+![barcode_scanner_demo.png](./barcode_scanner_demo.png)
 
 <br>
 
